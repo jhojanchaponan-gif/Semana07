@@ -1,0 +1,7 @@
+C:\Users\JHOJAN\source\repos\Semana8\CSharp\laboratorio07\Ejercico3\bin\Debug\Ejercico3.exe.config
+C:\Users\JHOJAN\source\repos\Semana8\CSharp\laboratorio07\Ejercico3\bin\Debug\Ejercico3.exe
+C:\Users\JHOJAN\source\repos\Semana8\CSharp\laboratorio07\Ejercico3\bin\Debug\Ejercico3.pdb
+C:\Users\JHOJAN\source\repos\Semana8\CSharp\laboratorio07\Ejercico3\obj\Debug\Ejercicio3.csproj.AssemblyReference.cache
+C:\Users\JHOJAN\source\repos\Semana8\CSharp\laboratorio07\Ejercico3\obj\Debug\Ejercicio3.csproj.CoreCompileInputs.cache
+C:\Users\JHOJAN\source\repos\Semana8\CSharp\laboratorio07\Ejercico3\obj\Debug\Ejercico3.exe
+C:\Users\JHOJAN\source\repos\Semana8\CSharp\laboratorio07\Ejercico3\obj\Debug\Ejercico3.pdb
